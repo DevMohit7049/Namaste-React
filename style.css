@@ -1,3 +1,54 @@
-#heading{
-    color: red;
+.header {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid black;
+}
+
+.logo {
+    width: 100px;
+}
+
+.nav-item>ul {
+    display: flex;
+    list-style: none;
+    font-size: 15px;
+}
+
+.nav-item>ul>li {
+    padding: 10px;
+    margin: 10px;
+}
+
+.res-container{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.res-card {
+    padding: 5px;
+    max-width: 250px;
+    /* height: 380px; */
+    border: 1px solid black;
+    
+}
+
+.res-card:hover{
+     box-shadow: silver;
+     cursor: pointer;
+}
+
+.search{
+    padding: 5px;
+}
+.res-logo{
+  
+     width: 190px;
+}
+
+.filter-btn{
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
 }
