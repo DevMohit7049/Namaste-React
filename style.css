@@ -47,8 +47,26 @@
      width: 190px;
 }
 
+.shimmer-container{
+     display: flex;
+     flex-wrap: wrap;
+     align-items: center;
+     justify-content: center;
+}
+
+.shimmer-cards{
+     width: 200px;
+     height: 400px;
+     margin: 10px;
+     background-color: rgb(225, 221, 221);
+}
+
 .filter-btn{
     padding: 10px;
     margin-top: 10px;
     margin-bottom: 10px;
+}
+.login{
+     padding: 0px 10px;
+     margin-right: 10px;
 }

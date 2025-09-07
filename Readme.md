@@ -76,3 +76,6 @@ Types of Export/Import
 
 
   
+# 2 types Routing in web apps
+ - Client Side Routing 
+ - SErver Side Routing
